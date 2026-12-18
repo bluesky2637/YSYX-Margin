@@ -1,0 +1,27 @@
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  user-select: none;
+  cursor: grab;
+  touch-action: none;
+}
+.zoom {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #152023da;
+  cursor: zoom-out;
+  z-index: 60;
+}
+.zoom img {
+  max-width: 95vw;
+  max-height: 92vh;
+  background: white;
+  object-fit: contain;
+}
+.zoom {
+  position: fixed;
+  pointer-events: auto;
+}

@@ -1,0 +1,44 @@
+{
+  "name": "ysyx-margin",
+  "version": "7.4.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs",
+    "check": "tsc --noEmit",
+    "test:independent": "node tests/independent.mjs",
+    "notices": "node tools/notices.mjs",
+    "package": "npm run notices && npm run build && node tools/package.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "prettier": "^3.6.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "1.8.0",
+    "@tiptap/core": "3.35.2",
+    "@tiptap/extension-code-block-lowlight": "3.35.2",
+    "@tiptap/extension-file-handler": "3.35.2",
+    "@tiptap/extension-highlight": "3.35.2",
+    "@tiptap/extension-image": "3.35.2",
+    "@tiptap/extension-list": "3.35.2",
+    "@tiptap/extension-placeholder": "3.35.2",
+    "@tiptap/extension-table": "3.35.2",
+    "@tiptap/markdown": "3.35.2",
+    "@tiptap/pm": "3.35.2",
+    "@tiptap/starter-kit": "3.35.2",
+    "@tiptap/suggestion": "3.35.2",
+    "@use-gesture/vanilla": "10.3.1",
+    "dexie": "4.4.7",
+    "diff": "8.0.4",
+    "fflate": "0.8.2",
+    "highlight.js": "11.13.0",
+    "lowlight": "3.3.0",
+    "perfect-freehand": "1.2.2",
+    "prismjs": "1.30.0"
+  },
+  "author": "bluesky2637",
+  "license": "MIT"
+}

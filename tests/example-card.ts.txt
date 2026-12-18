@@ -1,0 +1,18 @@
+// This fixture is copied to src/modules/example/module.ts only inside ADDON48.
+import type { Module } from '../../contracts'
+export default {
+ id:'example',
+ label:'练习卡',
+ description:'用于验证可插拔的卡片',
+ styles:'.example-body {color:#456987}',
+ validate:p=>typeof p.text==='string',
+ summary:p=>p.text,
+ activate(c){
+  c.card({
+   width:250,order:35,quickLabel:'练习',
+   paste:{type:'text',priority:60,read:text=>text.startsWith('? ')?text.slice(2):null},
+   async create(save,text='一道小练习'){await save({text})},
+   render(body,n){body.className='example-body';body.textContent=n.payload.text}
+  })
+ }
+} satisfies Module

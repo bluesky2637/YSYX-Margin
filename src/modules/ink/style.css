@@ -1,0 +1,67 @@
+.sheet {
+  position: fixed;
+  inset: 0;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+  z-index: 44;
+}
+.palette {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  position: fixed;
+  pointer-events: auto;
+  background: var(--paper);
+  box-shadow: 0 6px 28px #192c3720;
+  border: 1px solid #cedbd6;
+  border-radius: 13px;
+}
+.palette {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.palette {
+  right: 16px;
+  bottom: 76px;
+  width: min(370px, 92vw);
+  padding: 14px;
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+}
+.palette {
+  width: auto;
+  flex-wrap: wrap;
+  max-width: 95vw;
+  padding: 7px;
+  z-index: 54;
+}
+.on-article .ink-art {
+  pointer-events: none;
+}
+.on-article .ink-art polyline {
+  pointer-events: visibleStroke;
+  cursor: grab;
+}
+.palette strong {
+  font-size: 12px;
+  padding: 3px 7px;
+  color: #146259;
+}
+.palette {
+  max-height: 80vh;
+}
+.ink-after {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.palette.compact-ink > :not(.ink-minimize, .primary) {
+  display: none;
+}
+.ink-after input {
+  accent-color: #126f69;
+}

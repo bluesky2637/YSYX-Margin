@@ -1,0 +1,33 @@
+.markMenu {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 51;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #cdded8;
+  background: #fffefa;
+  border-radius: 12px;
+  box-shadow: 0 4px 22px #1335322b;
+}
+.markMenu {
+  flex-wrap: wrap;
+  max-width: calc(100vw - 14px);
+}
+.markMenu button {
+  font-size: 12px;
+  padding: 4px 6px;
+}
+.markMenu button.sw {
+  position: static;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid white;
+  padding: 0;
+}
+.markMenu button.sw:hover,
+.markMenu button.picked {
+  outline: 1.5px solid #255451;
+}

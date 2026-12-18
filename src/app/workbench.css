@@ -1,0 +1,171 @@
+.dock {
+  right: 18px;
+  bottom: 18px;
+  gap: 2px;
+  padding: 5px;
+  box-shadow:
+    0 4px 19px #153b3320,
+    0 1px 3px #16433a15;
+  border: 1px solid #c9dcd5;
+}
+.dock button {
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.dock .undo {
+  font-size: 18px;
+  padding: 4px 9px;
+}
+.dock .more {
+  position: relative;
+}
+.needs-review::after {
+  content: '';
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: #c97229;
+  width: 6px;
+  height: 6px;
+}
+button:disabled {
+  opacity: 0.42;
+}
+.add-pop,
+.add-handle {
+  position: fixed;
+  pointer-events: auto;
+  z-index: 39;
+  border-radius: 12px;
+  background: #fffefa;
+  box-shadow: 0 4px 26px #12352e25;
+  border: 1px solid #c5dbd4;
+}
+.add-handle {
+  width: 27px;
+  height: 27px;
+  background: #e1f3ec;
+  color: #166455;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  z-index: 7;
+}
+.add-handle:hover {
+  background: #087569;
+  color: white;
+}
+.add-pop {
+  padding: 11px 12px;
+  width: min(320px, 95vw);
+}
+.add-target {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 12px;
+}
+.add-target b {
+  color: #126353;
+  flex-shrink: 0;
+}
+.add-target span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  color: #67807a;
+}
+.add-grid,
+.command-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 9px 0 7px;
+}
+.add-item,
+.command-grid button {
+  flex: auto;
+  background: #edf5f1;
+  color: #184e44;
+  padding: 7px 10px;
+  border: 1px solid #d6e5dd;
+}
+.command-grid button {
+  flex: 1 0 40%;
+}
+.add-item:hover,
+.command-grid button:hover {
+  background: #d3efe5;
+}
+.command-list .group-name {
+  font-weight: 600;
+  margin-top: 9px;
+}
+.add-target span {
+  flex: 1;
+}
+.retarget {
+  font-size: 12px;
+  color: #166455;
+  padding: 2px 6px;
+  background: #f0f7f3;
+}
+@media (pointer: coarse) {
+  .add-handle {
+    height: 32px;
+    width: 32px;
+  }
+  .retarget {
+    min-height: 34px;
+  }
+}
+.add-pop small {
+  font-size: 11px;
+  color: #68817a;
+}
+@media (pointer: coarse) {
+  .dock button,
+  .add-item,
+  .command-grid button,
+  .tools button,
+  .markMenu button,
+  .paper-bar button,
+  .paper-tail button,
+  .margin-write-tail button,
+  .palette button {
+    min-height: 38px;
+  }
+}
+@media (max-width: 430px) {
+  .dock {
+    right: 8px;
+    bottom: 10px;
+    max-width: calc(100vw - 16px);
+  }
+  .dock button {
+    padding: 6px 9px;
+  }
+}
+
+/* Retain the natural dock dimensions so the collision test stays stable.
+   The original More button opens the complete list of commands. */
+.dock.dock-small {
+  visibility: hidden;
+  pointer-events: none;
+}
+.dock.dock-small .more {
+  visibility: visible;
+  pointer-events: auto;
+  color: #126357;
+  background: var(--paper);
+  box-shadow:
+    0 0 0 1px #bcd7ce,
+    0 2px 9px #153b3320;
+}
+.dock.dock-small .more:hover {
+  background: #e1f2ec;
+}

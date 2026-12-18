@@ -1,0 +1,113 @@
+.recall-image {
+  display: block;
+  max-width: 100%;
+  max-height: 46vh;
+  object-fit: contain;
+  margin: 7px 0;
+  border-radius: 6px;
+}
+.recall-source {
+  font-size: 12px;
+  color: #4f7168;
+  cursor: pointer;
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+.recall-source p {
+  white-space: pre-wrap;
+}
+.recall-item {
+  border-top: 1px solid #dbeae3;
+  padding: 9px 1px;
+  overflow-wrap: anywhere;
+}
+.recall-item p {
+  margin: 4px 0;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+.recall-item button {
+  color: #14625a;
+  background: #e8f4ef;
+  margin: 4px 4px 0 0;
+}
+.recall-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+.recall-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: #126f69;
+}
+
+.recall-pop button.recall-trash,
+.recall-item button.recall-trash,
+.panel button.recall-trash {
+  background: transparent;
+  color: #9b514b;
+  padding: 4px 6px;
+}
+.recall-pop button.recall-trash:hover,
+.panel button.recall-trash:hover {
+  background: #fbe9e5;
+  color: #892f26;
+}
+.recall-pop button.recall-action {
+  font-size: 12px;
+  padding: 4px 6px;
+}
+.recall-pop button.recall-trash:focus-visible {
+  outline: 2px solid #a3453d;
+}
+.recall-duplicate {
+  color: #93541a;
+  margin-bottom: 8px;
+}
+.definition-window {
+  overflow-wrap: anywhere;
+  z-index: 61;
+}
+.definition-window .panel-page,
+.definition-window .panel-page > div:last-child,
+.definition-window .writing-draft,
+.definition-window .writing-draft > div:has(> .write-page),
+.definition-window .write-page {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+.definition-window .panel-page {
+  min-height: 100%;
+}
+.definition-window .write-body {
+  flex: 1 0 auto;
+  min-height: 94px;
+}
+.definition-window .recall-position {
+  font-size: 12px;
+  color: #14685d;
+  background: #eaf4f0;
+}
+.definition-window .panel-page > div:last-child > button {
+  align-self: flex-start;
+}
+.definition-footer {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.definition-window > .panel-page > .row {
+  position: sticky;
+  top: -14px;
+  padding: 8px 0;
+  background: var(--paper);
+  z-index: 3;
+}
+.recall-size:focus-visible {
+  outline: 2px solid #378a7b;
+}

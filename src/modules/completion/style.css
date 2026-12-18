@@ -1,0 +1,78 @@
+.assist {
+  --menu-bg: #fff;
+  --menu-fg: #263c41;
+  --menu-line: #cedbd9;
+  --menu-active: #dff3ed;
+  --menu-accent: #006353;
+  --menu-hover: #f0f5f4;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 4px;
+  visibility: hidden;
+  pointer-events: auto;
+  width: max-content;
+  min-width: min(168px, calc(100vw - 16px));
+  max-width: min(320px, calc(100vw - 16px));
+  max-height: min(194px, 42dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  background: var(--menu-bg);
+  color: var(--menu-fg);
+  border: 1px solid var(--menu-line);
+  border-radius: 8px;
+  box-shadow:
+    0 4px 14px #09282f20,
+    0 1px 3px #09282f0a;
+}
+:host(.writing-dark) .assist {
+  --menu-bg: #161b22;
+  --menu-fg: #e6edf3;
+  --menu-line: #3c4957;
+  --menu-active: #173f3d;
+  --menu-accent: #a0eee0;
+  --menu-hover: #242e3a;
+}
+.assist button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  border-radius: 5px;
+  font:
+    13px/1.5 ui-monospace,
+    Consolas,
+    monospace;
+  text-align: left;
+  padding: 5px 8px;
+  color: var(--menu-fg);
+}
+.assist button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.assist button:hover {
+  background: var(--menu-hover);
+}
+.assist button[aria-selected='true'] {
+  color: var(--menu-accent);
+  background: var(--menu-active);
+}
+.assist button::after {
+  content: 'Tab';
+  visibility: hidden;
+  font:
+    11px/1.3 system-ui,
+    sans-serif;
+  opacity: 0.8;
+}
+.assist button[aria-selected='true']::after {
+  visibility: visible;
+}
+@media (pointer: coarse) {
+  .assist button {
+    min-height: 40px;
+  }
+}

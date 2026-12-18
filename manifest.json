@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "讲义页边笔记 · YSYX 7.4.1",
+  "version": "7.4.1",
+  "description": "在一生一芯讲义中直接写字、贴图、编辑高亮代码块。留白自动伸缩，支持离线英汉查词、手写和本地备份。",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ysyx.oscc.cc/docs/*"
+      ],
+      "js": [
+        "margin.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "author": "bluesky2637",
+  "options_ui": {
+    "page": "storage.html",
+    "open_in_tab": true
+  }
+}

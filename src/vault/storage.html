@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>存储与备份 · 讲义页边笔记</title>
+    <link rel="stylesheet" href="storage.css" />
+    <script src="storage.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="mark" aria-hidden="true"
+          ><svg viewBox="0 0 24 24">
+            <path
+              d="M5 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1M8 4v16M12 9h5M12 13h3"
+            /></svg></span
+        >讲义页边笔记<span class="version">YSYX Margin · 7.4.1</span>
+      </header>
+      <h1>存储与备份</h1>
+      <p>首次使用请先设置笔记目录。笔记会自动备份到电脑，即使移除扩展，已备份的文件也会保留。</p>
+      <section>
+        <div class="heading">
+          <h2>本地目录</h2>
+          <span id="state">正在读取</span>
+        </div>
+        <div class="folder">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"
+            /></svg
+          ><strong id="location">正在检查目录…</strong>
+        </div>
+        <p id="advice"></p>
+        <div class="actions">
+          <button id="pick">选择目录</button><button hidden id="reauth">重新授权</button
+          ><button hidden id="now">立即备份并校验</button><button hidden id="zip">下载 ZIP</button
+          ><button hidden id="detach">断开</button>
+        </div>
+        <div role="status" id="feedback"></div>
+        <dl>
+          <div>
+            <dt>本机记录（含回收站）</dt>
+            <dd id="count">—</dd>
+          </div>
+          <div>
+            <dt>数据大小（含附件与历史）</dt>
+            <dd id="size">—</dd>
+          </div>
+          <div>
+            <dt>最近成功备份</dt>
+            <dd id="last">—</dd>
+          </div>
+        </dl>
+      </section>
+      <h2>重装后如何恢复？</h2>
+      <p>
+        选择原来的父目录或其中的 <code>YSYX-Notes</code> 文件夹，核对记录数后确认恢复。使用 ZIP
+        时请先解压。浏览器只提供目录名，不显示完整磁盘路径。
+      </p>
+      <details>
+        <summary>备份里有什么？</summary>
+        <p>
+          打开 <code>README.md</code> 浏览笔记。<code>notes</code> 存放 Markdown，<code
+            >assets</code
+          >
+          存放原始图片和笔迹。<code>index.json</code> 与
+          <code>records</code> 保存恢复所需的索引、正文、回收站、设置与最近的历史版本。
+        </p>
+        <p>
+          备份是单向写入。请勿直接修改备份文件，手动改动不会同步回插件。旧文件可能仍留在目录中。文件未加密，请使用自己的专用目录，避免多个浏览器同时写入。
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

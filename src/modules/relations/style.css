@@ -1,0 +1,116 @@
+.rel-jump {
+  text-align: left;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rel-add,
+.rel-create,
+.rel-open {
+  color: #096c5b;
+  background: #e2f3ee;
+  font-weight: 600;
+}
+.tools .rel-trigger {
+  font-size: 11px;
+  color: #56736b;
+  letter-spacing: 0;
+  background: transparent;
+}
+.tools .rel-trigger:is(:hover, :focus-visible) {
+  background: #e7f4ee;
+  color: #075f52;
+}
+@media (pointer: coarse) {
+  .card:not(.active):not(:focus-within) .tools .rel-trigger {
+    display: none;
+  }
+}
+.rel-label {
+  display: block;
+  font-size: 13px;
+  margin-top: 12px;
+}
+.rel-title {
+  margin: 8px 0;
+  padding: 7px 9px;
+  border-left: 3px solid #18806d;
+  background: #eff7f3;
+  overflow-wrap: anywhere;
+}
+.rel-actions {
+  margin: 8px 0;
+}
+.rel-item {
+  padding: 4px 0;
+  border-bottom: 1px solid #e1ebe8;
+}
+.rel-item .rel-jump {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.rel-mini,
+.lex .rel-mini {
+  display: block;
+  background: transparent;
+  color: #57736b;
+  padding: 2px 6px;
+  line-height: 1.45;
+  min-height: 20px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+.lex .rel-mini {
+  padding: 2px 4px;
+  min-height: 24px;
+}
+.rel-mini:is(:hover, :focus-visible) {
+  color: #075f52;
+  background: #e7f4ee;
+}
+.rel-sample {
+  font-size: 14px;
+  color: #27413c;
+  padding: 4px 6px;
+}
+@media (pointer: coarse) {
+  .rel-mini,
+  .lex .rel-mini {
+    min-height: 32px;
+    min-width: 32px;
+  }
+}
+
+.rel-mini svg,
+.rel-count svg {
+  vertical-align: -0.08em;
+  margin-right: 0.3em;
+}
+.card.rel-matched {
+  outline: 2px solid #19997c;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #29977619;
+}
+.code-related {
+  max-width: 40%;
+  min-width: 0;
+  margin-right: 4px;
+}
+.code-related:empty {
+  display: none;
+}
+.snippet .code-related button.rel-mini {
+  font-size: 11px;
+  padding: 4px;
+  color: #a5dacd;
+  max-width: 100%;
+}
+.snippet .code-related button:hover {
+  background: #38565b;
+  color: white;
+}
